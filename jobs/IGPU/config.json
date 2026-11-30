@@ -1,0 +1,231 @@
+{
+  "job": "tkg_unlearning_igpu_IG_v1_job",
+  "variant": "IGPU-direct",
+  "settings": {
+    "tnt14": {
+      "reference": "tkg_unlearning_phase1_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS14",
+      "checkpoint": "model.pt"
+    },
+    "tcomplex": {
+      "reference": "tkg_unlearning_tcomplex_icews14_v1_job",
+      "model": "TComplEx",
+      "dataset": "ICEWS14",
+      "checkpoint": "model.pt"
+    },
+    "icews0515": {
+      "reference": "tkg_unlearning_icews0515_v2_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS05-15",
+      "checkpoint": "best.pt"
+    },
+    "yago15k": {
+      "reference": "tkg_unlearning_tnt_wiki_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "yago15k",
+      "checkpoint": "model.pt"
+    },
+    "teast": {
+      "reference": "tkg_unlearning_teast_icews14_v1_job/reference/icews14",
+      "model": "TeAST",
+      "dataset": "ICEWS14",
+      "checkpoint": "model.pt"
+    },
+    "tc0515": {
+      "reference": "tkg_unlearning_tcomplex_icews0515_v1_job/reference/icews0515",
+      "model": "TComplEx",
+      "dataset": "ICEWS05-15",
+      "checkpoint": "model.pt"
+    }
+  },
+  "original_seeds": [
+    0,
+    1,
+    2
+  ],
+  "calibration_source": "tkg_unlearning_method_v1_job",
+  "scale_samples": 4096,
+  "mrr_tolerance": 0.01,
+  "shard_configs": 3,
+  "grid": [
+    {
+      "lr": 0.0001,
+      "epochs": 5,
+      "gate_scale": 0.5,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 5,
+      "gate_scale": 0.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 5,
+      "gate_scale": 1.0,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 5,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 20,
+      "gate_scale": 0.5,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 20,
+      "gate_scale": 0.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.0001,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 5,
+      "gate_scale": 0.5,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.001,
+      "epochs": 5,
+      "gate_scale": 0.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 5,
+      "gate_scale": 1.0,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.001,
+      "epochs": 5,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 20,
+      "gate_scale": 0.5,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.001,
+      "epochs": 20,
+      "gate_scale": 0.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.001,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.003,
+      "epochs": 5,
+      "gate_scale": 0.5,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.003,
+      "epochs": 5,
+      "gate_scale": 0.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.003,
+      "epochs": 5,
+      "gate_scale": 1.0,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.003,
+      "epochs": 5,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.003,
+      "epochs": 20,
+      "gate_scale": 0.5,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.003,
+      "epochs": 20,
+      "gate_scale": 0.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.003,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 0.5
+    },
+    {
+      "lr": 0.003,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 40,
+      "gate_scale": 1.0,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 20,
+      "gate_scale": 1.5,
+      "repair_scale": 1.0
+    },
+    {
+      "lr": 0.001,
+      "epochs": 20,
+      "gate_scale": 1.0,
+      "repair_scale": 2.0
+    }
+  ],
+  "fixed": {
+    "batch_size": 1024,
+    "repair_lr": 0.0001,
+    "replay_cap": 20000
+  },
+  "evaluation": {
+    "batch_size": 128,
+    "std_ddof": 1
+  },
+  "runtime": {
+    "device": "cuda",
+    "gpu": "0",
+    "stage_limit_seconds": 7200,
+    "cpu_workers": 1,
+    "cpu_threads_per_worker": 2
+  }
+}

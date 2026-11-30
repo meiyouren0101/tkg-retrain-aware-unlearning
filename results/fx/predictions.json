@@ -1,0 +1,623 @@
+{
+  "FX-a1": {
+    "passed": true,
+    "support": 12,
+    "unknown": 0,
+    "total": 12,
+    "required": 12,
+    "observations": [
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      }
+    ]
+  },
+  "FX-a2": {
+    "passed": false,
+    "support": 11,
+    "unknown": 0,
+    "total": 12,
+    "required": 12,
+    "observations": [
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": false
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      }
+    ]
+  },
+  "FX-a3": {
+    "passed": false,
+    "support": 11,
+    "unknown": 0,
+    "total": 12,
+    "required": 12,
+    "observations": [
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": false
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      }
+    ]
+  },
+  "FX-a4": {
+    "passed": true,
+    "support": 48,
+    "unknown": 0,
+    "total": 48,
+    "required": 46,
+    "observations": [
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": "hits1_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": "hits10_agreement",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": "top10_rate_difference",
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": "logrank_w1",
+        "supported": true
+      }
+    ]
+  },
+  "FX-a5": {
+    "passed": true,
+    "support": 12,
+    "unknown": 0,
+    "total": 12,
+    "required": 12,
+    "observations": [
+      {
+        "dataset": "tnt14",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tnt14",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tcomplex",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "icews0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "yago15k",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "teast",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "event_0.01",
+        "metric": null,
+        "supported": true
+      },
+      {
+        "dataset": "tc0515",
+        "request": "pattern_0.01",
+        "metric": null,
+        "supported": true
+      }
+    ]
+  }
+}

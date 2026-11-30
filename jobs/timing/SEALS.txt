@@ -1,0 +1,2 @@
+# SHA-256 of byte-identical archived files
+e0239851a184cb13509784def3712ad18fbcabfecb6836a6dffd933ba879ab17  config.json  source_mtime_ns=1794281024352735600  state=published_byte_identical

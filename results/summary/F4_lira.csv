@@ -1,0 +1,79 @@
+﻿dataset,request,method,AUC,dist_from_0_5,closest_baseline,RAU_AUC_by_seed,valid_queries,reference_protocol
+tnt14,event_0.01,RAU,0.527815947417019,0.027815947417018982,false,"[0.5264618470929474, 0.5282018055417009, 0.5287841896164087]",1444,A4 events
+tnt14,event_0.01,FT,0.7535448846821823,0.2535448846821823,false,null,null,A4 events
+tnt14,event_0.01,GA,0.6822944402667259,0.18229444026672592,false,null,null,A4 events
+tnt14,event_0.01,NegGrad+,0.6193799589091551,0.11937995890915509,true,null,null,A4 events
+tnt14,event_0.01,GradientTransformation,0.7161484190959246,0.21614841909592464,false,null,null,A4 events
+tnt14,event_0.01,GraphDPO,0.7529241657778357,0.2529241657778357,false,null,null,A4 events
+tnt14,event_0.01,ZeroFisher,0.7661773061005772,0.2661773061005772,false,null,null,A4 events
+tnt14,event_0.01,SSD,0.6421347496438282,0.14213474964382822,false,null,null,A4 events
+tnt14,event_0.01,RandomLabeling,0.762994500118937,0.262994500118937,false,null,null,A4 events
+tnt14,event_0.01,SCRUB,0.765251970774728,0.26525197077472795,false,null,null,A4 events
+tnt14,event_0.01,SalUn,0.75953492561956,0.25953492561956004,false,null,null,A4 events
+tnt14,event_0.01,IGPU,0.7202528915779755,0.22025289157797545,false,null,null,A4 events
+tnt14,event_0.01,Original,0.7661773061005773,0.2661773061005773,false,null,null,A4 events
+tnt14,pattern_0.01,RAU,0.4893796785714969,0.01062032142850311,false,"[0.48844267297203714, 0.48957210619651864, 0.4901242565459349]",1446,VY-e patterns (triple mask)
+tnt14,pattern_0.01,FT,0.9277831422528053,0.42778314225280534,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,GA,0.8553724061607448,0.35537240616074484,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,NegGrad+,0.6012935000736519,0.1012935000736519,true,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,GradientTransformation,0.8865946711074636,0.3865946711074636,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,GraphDPO,0.918914509239013,0.41891450923901297,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,ZeroFisher,0.9516766415612424,0.45167664156124243,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,SSD,0.6695236202697765,0.16952362026977652,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,RandomLabeling,0.9390798339101141,0.43907983391011407,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,SCRUB,0.9444601552620957,0.4444601552620957,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,SalUn,0.9372414211442895,0.43724142114428954,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,IGPU,0.9025679255726518,0.40256792557265175,false,null,null,VY-e patterns (triple mask)
+tnt14,pattern_0.01,Original,0.9516766415612424,0.45167664156124243,false,null,null,VY-e patterns (triple mask)
+icews0515,event_0.01,RAU,0.5513042779087518,0.051304277908751805,false,"[0.5512990934269282, 0.5519636149128195, 0.5506501253865077]",7378,A4 events
+icews0515,event_0.01,FT,0.7349377361889237,0.23493773618892366,false,null,null,A4 events
+icews0515,event_0.01,GA,0.7150896622957196,0.21508966229571957,false,null,null,A4 events
+icews0515,event_0.01,NegGrad+,0.659716482847041,0.15971648284704099,true,null,null,A4 events
+icews0515,event_0.01,GradientTransformation,0.7560436398345836,0.25604363983458356,false,null,null,A4 events
+icews0515,event_0.01,GraphDPO,0.7540553140519229,0.25405531405192294,false,null,null,A4 events
+icews0515,event_0.01,ZeroFisher,0.7572982081980126,0.25729820819801263,false,null,null,A4 events
+icews0515,event_0.01,SSD,0.6641509835861871,0.16415098358618707,false,null,null,A4 events
+icews0515,event_0.01,RandomLabeling,0.7567694859666337,0.25676948596663374,false,null,null,A4 events
+icews0515,event_0.01,SCRUB,0.6754576391369427,0.17545763913694268,false,null,null,A4 events
+icews0515,event_0.01,SalUn,0.7557721662454538,0.25577216624545385,false,null,null,A4 events
+icews0515,event_0.01,IGPU,0.6992657928079109,0.1992657928079109,false,null,null,A4 events
+icews0515,event_0.01,Original,0.7572512349495102,0.2572512349495102,false,null,null,A4 events
+icews0515,pattern_0.01,RAU,0.5292174778340056,0.029217477834005634,false,"[0.5291985824751643, 0.5293493093509669, 0.5291045416758856]",7378,VY-e patterns (triple mask)
+icews0515,pattern_0.01,FT,0.863040955195814,0.36304095519581403,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,GA,0.8170637309829973,0.31706373098299734,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,NegGrad+,0.6728135056434277,0.17281350564342768,true,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,GradientTransformation,0.9076746144990407,0.40767461449904074,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,GraphDPO,0.9027347092965852,0.40273470929658517,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,ZeroFisher,0.9095698553645613,0.40956985536456125,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,SSD,0.7510096454570075,0.25100964545700755,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,RandomLabeling,0.9026596480546065,0.4026596480546065,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,SCRUB,0.798085126503316,0.298085126503316,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,SalUn,0.9015542031221498,0.40155420312214984,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,IGPU,0.8685013700650732,0.3685013700650732,false,null,null,VY-e patterns (triple mask)
+icews0515,pattern_0.01,Original,0.9095948430176992,0.4095948430176992,false,null,null,VY-e patterns (triple mask)
+teast,event_0.01,RAU,0.5294495419003845,0.029449541900384513,false,"[0.5297264063351264, 0.5295069482278374, 0.5291152711381896]",1444,A4 events
+teast,event_0.01,FT,0.7859820814245849,0.2859820814245849,false,null,null,A4 events
+teast,event_0.01,GA,0.7825958274823961,0.2825958274823961,false,null,null,A4 events
+teast,event_0.01,NegGrad+,0.7625029254686505,0.2625029254686505,false,null,null,A4 events
+teast,event_0.01,GradientTransformation,0.7880944456380782,0.2880944456380782,false,null,null,A4 events
+teast,event_0.01,GraphDPO,0.7880944456380782,0.2880944456380782,false,null,null,A4 events
+teast,event_0.01,ZeroFisher,0.7880944456380782,0.2880944456380782,false,null,null,A4 events
+teast,event_0.01,SSD,0.7727572526044665,0.2727572526044665,false,null,null,A4 events
+teast,event_0.01,RandomLabeling,0.7843524355245893,0.28435243552458933,false,null,null,A4 events
+teast,event_0.01,SCRUB,0.7432926996928098,0.24329269969280976,true,null,null,A4 events
+teast,event_0.01,SalUn,0.7850885665651225,0.2850885665651225,false,null,null,A4 events
+teast,event_0.01,IGPU,0.7531962903139172,0.2531962903139172,false,null,null,A4 events
+teast,event_0.01,Original,0.7880944456380783,0.2880944456380783,false,null,null,A4 events
+teast,pattern_0.01,RAU,0.5144891202388491,0.014489120238849074,false,"[0.5141188837810797, 0.513912419245919, 0.5154360576895485]",1446,VY-e patterns (triple mask)
+teast,pattern_0.01,FT,0.9323058729603039,0.43230587296030387,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,GA,0.9255184808954544,0.4255184808954544,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,NegGrad+,0.8680435273344315,0.36804352733443146,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,GradientTransformation,0.9401417688069089,0.4401417688069089,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,GraphDPO,0.9403961230388977,0.44039612303889775,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,ZeroFisher,0.9403961230388977,0.44039612303889775,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,SSD,0.82984602601603,0.32984602601602997,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,RandomLabeling,0.9365708458238717,0.43657084582387173,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,SCRUB,0.8840174194786719,0.38401741947867185,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,SalUn,0.9369868995215495,0.43698689952154945,false,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,IGPU,0.8237181375690527,0.32371813756905266,true,null,null,VY-e patterns (triple mask)
+teast,pattern_0.01,Original,0.9403961230388977,0.44039612303889775,false,null,null,VY-e patterns (triple mask)

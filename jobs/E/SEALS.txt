@@ -1,0 +1,4 @@
+# SHA-256 of byte-identical archived files
+1dc9ebf7a9370026b3560ea11870f8d52292ad205e83479dcee715284e4b9771  PROTOCOL.md  source_mtime_ns=1794802739312132400  state=published_byte_identical
+effa5471822741f9e18ed5aa9aedf28c1eb4db1d6f20b13be4ae5df79dbba0dc  PREDICTIONS.txt  source_mtime_ns=1794791193121168300  state=published_byte_identical
+a55f83ad6d294e53a4d1d4663e9d0e6844619d8c83e1bf70c83574b5787d6f26  config.json  source_mtime_ns=1794802739319326500  state=published_byte_identical

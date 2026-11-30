@@ -1,0 +1,16 @@
+{
+  "seal": "53193af86e3937154c4513f7861dcae19c4b86b5d8d9c44d25bf8fc0fb6ad66e",
+  "manifest_sha256": "00b595c8acbe1f6a4ae1a0528d8629746553260f96686a78b78bf00e1e59abfc",
+  "config": {
+    "code": "d8954946a54b598c669ab7c2c513b0cc3cf3da26c166723b7b2c9e1fa39be9c6",
+    "config": "b894e5a9235a296299105c31ae15027564e220661c15e5b12c6b3f6763e3a870",
+    "parent_C": "18b1fb3572a39b0356aec1c12e14ddd3971c7296890e6855747193850dee3e7a",
+    "predictions": "fa2e25707a35d79db246c45e99d01e487313c97eec0d41845d04b8375378c7c9",
+    "protocol": "beb33a849277744e3fe493721bb4f32cd3c0cf4d69c18dbe37a491112769cc75"
+  },
+  "predictions": 21,
+  "bootstrap_draws": 4000,
+  "utility_threshold": 0.01,
+  "summary_reuses_final_C": true,
+  "local_postprocessing_only": true
+}

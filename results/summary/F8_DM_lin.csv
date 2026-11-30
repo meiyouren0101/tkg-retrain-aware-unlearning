@@ -1,0 +1,9 @@
+﻿branch,calibration_retrains,subset_models,tnt14__event_0.01,tnt14__pattern_0.01,teast__event_0.01,teast__pattern_0.01,tc0515__event_0.01,tc0515__pattern_0.01,scope,status,reason
+R0,10,0,0.3706238776358773,0.5386064632820715,0.34299354455598113,0.5428770321955213,0.4780683441076845,0.5582832711111896,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+S1,10,0,0.7204325731384468,1.5030991437020884,1.1018072716293545,1.3122243585112443,1.0559921573121458,1.3389380161025406,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+S2,10,0,0.6743915223770003,1.4391078984187624,0.7647423301947437,1.07682439142282,0.7986800803140377,0.9156959808794948,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+S3,10,0,0.32872572139700457,0.5870775243299574,0.30876755839183345,0.43521473925079057,0.4428287875006321,0.521792294558529,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+DM10,0,10,0.8902513972683043,2.1826159208820344,null,null,null,null,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+DM50,0,50,0.3323825425280971,1.4768285676832384,null,null,null,null,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+DM200,0,200,0.3939925845044105,1.2694437278161244,null,null,null,null,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories
+RAU-original,10,0,0.3816975925821488,0.5482623546050674,0.34116523962326384,0.5331734304086222,0.5266685448134931,0.622080254050514,historical_full_filter,HISTORICAL_ONLY,M subset weights absent in audited source and backup directories

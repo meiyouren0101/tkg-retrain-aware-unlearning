@@ -1,0 +1,14 @@
+{
+  "version": "V-BC-1",
+  "confirmed_date": "2026-11-18",
+  "sealed_utc": "2026-11-18T04:18:53.141807+00:00",
+  "files": {
+    "PROTOCOL.md": "ee6967b8495f3a12d6eaf6ee4c767adc9f1f116eb960463c9c54d022b64115ed",
+    "PREDICTIONS.txt": "c29542a05a047f956766f7c9fd1e7b85edf0913b763871e6255422269a9e274c",
+    "selection_rule.py": "7c5efbce94aee305235acd213d3b1a0777987aa2817392dae2100577fae63182",
+    "inputs/dev_retrain_valid_mrr.csv": "dc59b81b4c69d350ff7d5746933dafca0e12b92b54dcafa1a247fbafd48bb9c4",
+    "inputs/a1_config_seeds.csv": "e82ea274d24b09199a1e0c0c784412ea4c153e21c3a05c2f3f8a71f673f0462a"
+  },
+  "source_report_sha256": "96157cf2fc513d74a9d42bd07db195681d7d9b4155a726d3178b45fb5d615b88",
+  "scientific_run_started": false
+}

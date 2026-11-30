@@ -1,0 +1,4 @@
+# SHA-256 of byte-identical archived files
+ee6967b8495f3a12d6eaf6ee4c767adc9f1f116eb960463c9c54d022b64115ed  PROTOCOL.md  source_mtime_ns=1794982789663684400  state=published_byte_identical
+c29542a05a047f956766f7c9fd1e7b85edf0913b763871e6255422269a9e274c  PREDICTIONS.txt  source_mtime_ns=1794982789656557900  state=published_byte_identical
+b3e48937ff995b9d101197b49adccb8b6406c712b66cdaaa0e3001086ec25a50  FROZEN.json  source_mtime_ns=1794982789593790200  state=published_byte_identical

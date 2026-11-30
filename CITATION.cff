@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated paper."
+title: "Retrain-Aware Unlearning for Temporal Knowledge Graphs"
+type: software
+authors:
+  - family-names: Li
+    given-names: Shibo
+  - family-names: Xu
+    given-names: Shuang
+    affiliation: Dalian Minzu University
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/meiyouren0101/tkg-retrain-aware-unlearning"
+keywords:
+  - temporal knowledge graphs
+  - machine unlearning
+  - knowledge graph completion
+  - retraining

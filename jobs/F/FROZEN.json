@@ -1,0 +1,16 @@
+{
+  "job": "F",
+  "files": {
+    "f2_baseline_audit.md": "339ac697e0aa0a261ade91855d23375399d29fb821039fa5ba7a150da2859bd3",
+    "PREDICTIONS.txt": "a1f06eb4fe85b7b04c1a527a47696a22d91832237cb4250ea869ed6f388f21e6",
+    "PROTOCOL.md": "8b6dcc01d0b196af35dd926710a81346aceb8003a6c7ca965658fb71465cf60f"
+  },
+  "historic_inputs": {
+    "valsel_V_bc_report/summary/main_table_valid.csv": "d9911c55a90783cb0845d019892bd89cbdd4aa1cfd8f7bfa2443d2ce872532f9",
+    "valsel_V_bc_report/summary/cell_comparisons.csv": "2cbff8c40faaa4c3aa6bf3da6c02e74b600b6429d8521895d7dcd2f1bc936d58",
+    "valsel_V_bc_report/summary/selection_valid.csv": "96333d0cdbdda6767de71e98941f3c0a89db7b1a788c527b29b273daee37b2f6",
+    "igpu_IG_report/summary/formal_seed.csv": "8b612eb518e87f4616151a222508cf2eabcf8f2b3bac4179821db3ea7caa7108",
+    "igpu_IG_report/summary/main_igpu.csv": "7710425a64dcd027b4d9e3bd3b168f8f88bb14941be34fa97b7377e0f6a0ded5"
+  },
+  "sealed_utc": "2026-11-20T13:20:32.091952+00:00"
+}

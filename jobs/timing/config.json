@@ -1,0 +1,77 @@
+{
+  "version": "timing_v1",
+  "repeats": 3,
+  "deletion": "event_0.01",
+  "original_seed": 0,
+  "retrain_seeds": [
+    0,
+    1
+  ],
+  "runtime": {
+    "device": "cuda",
+    "gpu": "0",
+    "stage_limit_seconds": 7200,
+    "dependency_poll_seconds": 300,
+    "poll_seconds": 60,
+    "hold_lock_seconds": 45,
+    "heartbeat_seconds": 600,
+    "competitive_oom_retries": 3,
+    "short_stage_seconds": 300,
+    "yield_seconds": 90
+  },
+  "settings": {
+    "tnt14": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_phase1_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "tnt14",
+      "checkpoint": "model.pt"
+    },
+    "tcomplex": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_tcomplex_icews14_v1_job",
+      "model": "TComplEx",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "tcomplex",
+      "checkpoint": "model.pt"
+    },
+    "icews0515": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_icews0515_v2_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS05-15",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "icews0515",
+      "checkpoint": "best.pt"
+    },
+    "yago15k": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_tnt_wiki_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "yago15k",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "yago15k",
+      "checkpoint": "model.pt"
+    },
+    "teast": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_teast_icews14_v1_job/reference/icews14",
+      "model": "TeAST",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_teast_icews14_v1_job/methods",
+      "method_dataset": "icews14",
+      "checkpoint": "model.pt"
+    }
+  },
+  "sources": {
+    "v1": "../tkg_unlearning_method_v1_job",
+    "v2": "../tkg_unlearning_method_v2_job",
+    "ablation": "../tkg_unlearning_method_v2_ablation_job",
+    "baseline_v1": "../tkg_unlearning_baselines_ext_v1_job",
+    "baseline_v2": "../tkg_unlearning_baselines_ext_v2_job",
+    "lrext": "../tkg_unlearning_tnt_methods_yago_lrext_v1_job"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "settings": {
+    "tnt14": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_phase1_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "tnt14",
+      "checkpoint": "model.pt",
+      "plan_source": "../tkg_unlearning_method_v2_ablation_job"
+    },
+    "teast": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_teast_icews14_v1_job/reference/icews14",
+      "model": "TeAST",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_teast_icews14_v1_job/methods",
+      "method_dataset": "icews14",
+      "checkpoint": "model.pt",
+      "plan_source": "../tkg_unlearning_teast_icews14_v1_job/methods"
+    },
+    "tc0515": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_tcomplex_icews0515_v1_job/reference/icews0515",
+      "methods": "../tkg_unlearning_tcomplex_icews0515_v1_job/methods",
+      "method_dataset": "icews0515",
+      "checkpoint": "model.pt",
+      "dataset": "ICEWS05-15",
+      "model": "TComplEx",
+      "completion_root": "../tkg_unlearning_tcomplex_icews0515_v1_job",
+      "plan_source": "../tkg_unlearning_tcomplex_icews0515_v1_job/methods"
+    }
+  },
+  "sources": {
+    "v1": "../tkg_unlearning_method_v1_job",
+    "v2": "../tkg_unlearning_method_v2_job",
+    "ablation": "../tkg_unlearning_method_v2_ablation_job",
+    "baseline_v1": "../tkg_unlearning_baselines_ext_v1_job",
+    "baseline_v2": "../tkg_unlearning_baselines_ext_v2_job",
+    "lrext": "../tkg_unlearning_tnt_methods_yago_lrext_v1_job"
+  },
+  "runtime": {
+    "device": "cuda",
+    "gpu": "0",
+    "stage_limit_seconds": 7200,
+    "dependency_poll_seconds": 300,
+    "poll_seconds": 60,
+    "hold_lock_seconds": 45,
+    "heartbeat_seconds": 600,
+    "competitive_oom_retries": 3,
+    "short_stage_seconds": 300,
+    "yield_seconds": 90
+  },
+  "evaluation": {
+    "batch_size": 128,
+    "std_ddof": 1,
+    "test_limit": null
+  },
+  "selection": {
+    "mrr_tolerance": 0.01,
+    "scope": "dev_original_seed_0",
+    "if_no_feasible": "skip_method"
+  },
+  "dev_seed": 0,
+  "batch_size": 1000,
+  "version": "seqgrid_E_v1",
+  "envvar": "SEQGRID_PYTHON",
+  "dev_lrs": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "requested_deletions": [
+    "event_0.01",
+    "pattern_0.01"
+  ],
+  "smoke": false,
+  "gate": {
+    "z": 0.35,
+    "tau": 0.8,
+    "steps": 400,
+    "lambda_R": 1.0,
+    "lambda_KL": 5.0,
+    "margin": 0.1,
+    "batch_size": 1000,
+    "check_batch_size": 128
+  },
+  "newbaselines": "../tkg_unlearning_newbaselines_v1_job",
+  "screen": "../tkg_unlearning_gate_screen_v1_job",
+  "extension": "../tkg_unlearning_ext_refs_v1_job",
+  "v4": "../tkg_unlearning_gate_v4_v1_job",
+  "supp": "../tkg_unlearning_tnt_supp_v1_job",
+  "timing": "../tkg_unlearning_timing_v1_job",
+  "bootstrap": {
+    "repeats": 1000,
+    "seed": 2026111201,
+    "unit": "quadruple; both directions together; within original seed",
+    "confidence": 0.95
+  },
+  "timing_repeats": 3,
+  "shard_configs": 3,
+  "job": "tkg_unlearning_seqgrid_E_v1_job",
+  "final_source": "../tkg_unlearning_final_v1_job",
+  "repetitions": 3,
+  "calibration_retrains": 2,
+  "deletion": "event_0.01",
+  "timing_settings": [
+    "tnt14",
+    "tcomplex",
+    "icews0515",
+    "yago15k",
+    "teast",
+    "tc0515"
+  ],
+  "original_seeds": [
+    0,
+    1,
+    2
+  ],
+  "sets_to_run": [
+    "event_0.01",
+    "pattern_0.01"
+  ],
+  "ready_to_run": true,
+  "order": [
+    "E2",
+    "E1",
+    "E3"
+  ],
+  "E1": {
+    "steps": 10,
+    "request_size": 723,
+    "K": 5,
+    "seeds": {
+      "D4": 2026111604,
+      "D5": 2026111605,
+      "D6": 2026111606,
+      "D7": 2026111607,
+      "D8": 2026111608,
+      "D9": 2026111609,
+      "D10": 2026111610
+    },
+    "retrain_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "recal_seed": 2026111650,
+    "calibration_fraction": 0.005,
+    "methods": [
+      "Final",
+      "Final-recal5",
+      "FT",
+      "NegGrad+",
+      "SSD"
+    ],
+    "scarcity_policy": "equal_current_n_R_no_refill",
+    "weighting": {
+      "reference": "D1 queries against R1",
+      "strata": [
+        "0",
+        "1-5",
+        "6-20",
+        ">20"
+      ],
+      "predictions_weighted": [
+        "E1-a",
+        "E1-c"
+      ],
+      "predictions_original": [
+        "E1-b",
+        "E1-d"
+      ],
+      "missing_positive_weight_bin": "null_no_renormalization"
+    }
+  },
+  "E2": {
+    "methods": [
+      "FT",
+      "GA",
+      "NegGrad+",
+      "SSD",
+      "SCRUB"
+    ],
+    "shard_size": {
+      "FT": 30,
+      "GA": 30,
+      "NegGrad+": 30,
+      "SSD": 60,
+      "SCRUB": 6
+    }
+  },
+  "E3": {
+    "K": 5,
+    "seeds": {
+      "hub": 2026111661,
+      "repeat": 2026111662,
+      "isolated": 2026111663
+    },
+    "retrain_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "methods": [
+      "Final",
+      "FT",
+      "NegGrad+",
+      "SSD"
+    ]
+  },
+  "job_kind": "seqgrid_E"
+}

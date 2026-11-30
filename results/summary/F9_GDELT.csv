@@ -1,0 +1,6 @@
+﻿dataset,request,method,seconds,G,utility,test_mrr,under_seed0,over_seed0,historic_G_VY,historic_utility_VY,historic_G_original_seed0,reason,scope
+GDELT,event_0.01,retrain,873,null,null,null,null,null,null,null,null,null,historical baseline; original machine timing
+GDELT,event_0.01,FT,null,0.43690642114530737,0.0015659547855775928,null,0.1406290616064466,0.09394766484706697,0.43690642114530737,0.0015659547855775928,0.4367134112678885,null,historical baseline; original machine timing
+GDELT,event_0.01,NegGrad+,null,0.4099914600955989,0.000872179223392037,null,0.12072177454293388,0.09357941252924357,0.4099914600955989,0.000872179223392037,0.4095940852514918,null,historical baseline; original machine timing
+GDELT,event_0.01,SSD,null,0.4122722868491768,0.00018947032619749207,null,0.13807295728273114,0.07965081015509921,0.4122722868491768,0.00018947032619749207,0.4132173226755759,null,historical baseline; original machine timing
+GDELT,event_0.01,RAU,71,null,null,null,null,null,0.3649244781691489,0.001259139956357865,0.3644688777403304,"filter differs, verified historical best calibration checkpoint absent",F9 INCOMPLETE; historical timing

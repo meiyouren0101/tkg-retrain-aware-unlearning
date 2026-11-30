@@ -1,0 +1,9 @@
+{
+  "revision": "VY-r2-c1-10of12",
+  "authorization": "author-confirmed with subsequent c1 change, prior to scientific tests and production",
+  "supersedes_sha256": "e6646bef39d6d645d3b432ab3db41569309bbf6a55821a683e4c89ce64efaef0",
+  "files": {
+    "PROTOCOL.md": "f1f4a1b5cb477f0f9aceeb1497c49a408e2039efebb0208ede65b50c8a8165b6",
+    "PREDICTIONS.txt": "8dc55fabb3b9b73b78da1f9ed28ea435b7fbc88cce554454ddb8416bd80645e7"
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "settings": {
+    "tnt14": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_phase1_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "tnt14",
+      "checkpoint": "model.pt",
+      "plan_source": "../tkg_unlearning_method_v2_ablation_job"
+    },
+    "tcomplex": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_tcomplex_icews14_v1_job",
+      "model": "TComplEx",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "tcomplex",
+      "checkpoint": "model.pt",
+      "plan_source": "../tkg_unlearning_tnt_methods_v1_job"
+    },
+    "icews0515": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_icews0515_v2_job",
+      "model": "TNTComplEx",
+      "dataset": "ICEWS05-15",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "icews0515",
+      "checkpoint": "best.pt",
+      "plan_source": "../tkg_unlearning_tnt_methods_v1_job"
+    },
+    "yago15k": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_tnt_wiki_v1_job",
+      "model": "TNTComplEx",
+      "dataset": "yago15k",
+      "methods": "../tkg_unlearning_tnt_methods_v1_job",
+      "method_dataset": "yago15k",
+      "checkpoint": "model.pt",
+      "plan_source": "../tkg_unlearning_tnt_methods_yago_lrext_v1_job"
+    },
+    "teast": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_teast_icews14_v1_job/reference/icews14",
+      "model": "TeAST",
+      "dataset": "ICEWS14",
+      "methods": "../tkg_unlearning_teast_icews14_v1_job/methods",
+      "method_dataset": "icews14",
+      "checkpoint": "model.pt",
+      "plan_source": "../tkg_unlearning_teast_icews14_v1_job/methods"
+    },
+    "tc0515": {
+      "enabled": true,
+      "reference": "../tkg_unlearning_tcomplex_icews0515_v1_job/reference/icews0515",
+      "methods": "../tkg_unlearning_tcomplex_icews0515_v1_job/methods",
+      "method_dataset": "icews0515",
+      "checkpoint": "model.pt",
+      "dataset": "ICEWS05-15",
+      "model": "TComplEx",
+      "completion_root": "../tkg_unlearning_tcomplex_icews0515_v1_job",
+      "plan_source": "../tkg_unlearning_tcomplex_icews0515_v1_job/methods"
+    }
+  },
+  "sources": {
+    "v1": "../tkg_unlearning_method_v1_job",
+    "v2": "../tkg_unlearning_method_v2_job",
+    "ablation": "../tkg_unlearning_method_v2_ablation_job",
+    "baseline_v1": "../tkg_unlearning_baselines_ext_v1_job",
+    "baseline_v2": "../tkg_unlearning_baselines_ext_v2_job",
+    "lrext": "../tkg_unlearning_tnt_methods_yago_lrext_v1_job"
+  },
+  "runtime": {
+    "device": "cuda",
+    "gpu": "0",
+    "stage_limit_seconds": 7200,
+    "dependency_poll_seconds": 300,
+    "poll_seconds": 60,
+    "hold_lock_seconds": 45,
+    "heartbeat_seconds": 600,
+    "competitive_oom_retries": 3,
+    "short_stage_seconds": 300,
+    "yield_seconds": 90
+  },
+  "evaluation": {
+    "batch_size": 128,
+    "std_ddof": 1,
+    "test_limit": null
+  },
+  "selection": {
+    "mrr_tolerance": 0.01,
+    "scope": "dev_original_seed_0",
+    "if_no_feasible": "skip_method"
+  },
+  "dev_seed": 0,
+  "batch_size": 1000,
+  "version": "gdelt_v1_distinct_resumable",
+  "envvar": "P2_PYTHON",
+  "dev_lrs": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "requested_deletions": [
+    "event_0.01",
+    "pattern_0.01"
+  ],
+  "smoke": false,
+  "gate": {
+    "z": 0.35,
+    "tau": 0.8,
+    "steps": 400,
+    "lambda_R": 1.0,
+    "lambda_KL": 5.0,
+    "margin": 0.1,
+    "batch_size": 1000,
+    "check_batch_size": 128
+  },
+  "newbaselines": "../tkg_unlearning_newbaselines_v1_job",
+  "screen": "../tkg_unlearning_gate_screen_v1_job",
+  "extension": "../tkg_unlearning_ext_refs_v1_job",
+  "v4": "../tkg_unlearning_gate_v4_v1_job",
+  "supp": "../tkg_unlearning_tnt_supp_v1_job",
+  "timing": "../tkg_unlearning_timing_v1_job",
+  "groups": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": true,
+    "G5": true,
+    "G6": true,
+    "G7": true
+  },
+  "bootstrap": {
+    "repeats": 1000,
+    "seed": 2026111201,
+    "unit": "quadruple; both directions together; within original seed",
+    "confidence": 0.95
+  },
+  "regcn": {
+    "icews14s": {
+      "reference": "../tkg_unlearning_phase2a_v2_job",
+      "methods": "../tkg_unlearning_phase2b_v5_job"
+    },
+    "icews18": {
+      "reference": "../tkg_unlearning_regcn_icews18_v1_job",
+      "methods": null
+    },
+    "yago": {
+      "reference": "../tkg_unlearning_regcn_yago_v1_job",
+      "methods": "../tkg_unlearning_regcn_yago_2b_v1_job"
+    }
+  },
+  "timing_repeats": 3,
+  "shard_configs": 3,
+  "job": "tkg_unlearning_gdelt_v1_job",
+  "final_source": "../tkg_unlearning_final_v1_job",
+  "repetitions": 3,
+  "calibration_retrains": 2,
+  "deletion": "event_0.01",
+  "timing_settings": [
+    "tnt14",
+    "tcomplex",
+    "icews0515",
+    "yago15k",
+    "teast",
+    "tc0515"
+  ],
+  "job_kind": "gdelt",
+  "variants": [
+    "Point",
+    "Interval-NoStop"
+  ],
+  "learning_rates": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "tier": 1,
+  "original_seeds": [
+    0
+  ],
+  "sets_to_run": [
+    "event_0.01",
+    "pattern_0.01"
+  ],
+  "gdelt": {
+    "processed_directory": null,
+    "raw_directory": null,
+    "source_candidates": [
+      "../tkg_unlearning_teast_icews14_v1_job/vendor/teast",
+      "../tkg_unlearning_teast_icews14_v1_job/reference/icews14/vendor/teast",
+      "../tkg_unlearning_teast_icews14_v1_job/methods/vendor/teast"
+    ],
+    "pool_seed": 20261115,
+    "deletion_seed": 20261116,
+    "scarcity_policy": "equal_no_refill",
+    "max_hours": 48,
+    "learning_rate": 0.01,
+    "tier1b_threshold_seconds": 14400,
+    "fragment_soft_seconds": 6000,
+    "fragment_hard_seconds": 7200,
+    "no_epoch_fragment_limit": 3,
+    "dev_reference": "train_if_enabled",
+    "feature_view": "distinct_quadruples",
+    "primary_utility": "relative_original_same_cleaned_test",
+    "split_protocol": "original_rows_unchanged"
+  },
+  "enable_tier1b": true,
+  "tier1b_grids": {
+    "Final": [
+      {
+        "learning_rate": 0.001
+      },
+      {
+        "learning_rate": 0.003
+      },
+      {
+        "learning_rate": 0.01
+      },
+      {
+        "learning_rate": 0.03
+      },
+      {
+        "learning_rate": 0.1
+      }
+    ],
+    "FT": [
+      {
+        "learning_rate": 0.01,
+        "steps": 20
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 100
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 400
+      },
+      {
+        "learning_rate": 0.03,
+        "steps": 20
+      },
+      {
+        "learning_rate": 0.03,
+        "steps": 100
+      },
+      {
+        "learning_rate": 0.03,
+        "steps": 400
+      },
+      {
+        "learning_rate": 0.1,
+        "steps": 20
+      },
+      {
+        "learning_rate": 0.1,
+        "steps": 100
+      },
+      {
+        "learning_rate": 0.1,
+        "steps": 400
+      }
+    ],
+    "NegGrad+": [
+      {
+        "learning_rate": 0.003,
+        "steps": 10,
+        "weight": 0.02
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 10,
+        "weight": 0.05
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 10,
+        "weight": 0.1
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 10,
+        "weight": 0.3
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 20,
+        "weight": 0.02
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 20,
+        "weight": 0.05
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 20,
+        "weight": 0.1
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 20,
+        "weight": 0.3
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 50,
+        "weight": 0.02
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 50,
+        "weight": 0.05
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 50,
+        "weight": 0.1
+      },
+      {
+        "learning_rate": 0.003,
+        "steps": 50,
+        "weight": 0.3
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 10,
+        "weight": 0.02
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 10,
+        "weight": 0.05
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 10,
+        "weight": 0.1
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 10,
+        "weight": 0.3
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 20,
+        "weight": 0.02
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 20,
+        "weight": 0.05
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 20,
+        "weight": 0.1
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 20,
+        "weight": 0.3
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 50,
+        "weight": 0.02
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 50,
+        "weight": 0.05
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 50,
+        "weight": 0.1
+      },
+      {
+        "learning_rate": 0.01,
+        "steps": 50,
+        "weight": 0.3
+      }
+    ],
+    "SSD": [
+      {
+        "alpha": 1.0,
+        "lambda": 0.1,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 1.0,
+        "lambda": 1.0,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 1.0,
+        "lambda": 5.0,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 10.0,
+        "lambda": 0.1,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 10.0,
+        "lambda": 1.0,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 10.0,
+        "lambda": 5.0,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 50.0,
+        "lambda": 0.1,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 50.0,
+        "lambda": 1.0,
+        "fisher_batch_size": 8
+      },
+      {
+        "alpha": 50.0,
+        "lambda": 5.0,
+        "fisher_batch_size": 8
+      }
+    ]
+  }
+}

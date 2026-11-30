@@ -1,0 +1,213 @@
+{
+  "version": "regcn_yago_2b_v1",
+  "device": "cuda",
+  "smoke": false,
+  "dataset": "YAGO",
+  "history_length": 1,
+  "max_epochs": 50,
+  "patience": 5,
+  "original_seeds": [
+    0,
+    1,
+    2
+  ],
+  "retrain_seed_base": 100,
+  "deletion_seed": 20261107,
+  "deletion_pools": {
+    "seed": 20261107,
+    "fractions": {
+      "formal": 0.6,
+      "dev": 0.2,
+      "calibration": 0.2
+    },
+    "rounding": "half_up_then_minimum_error_sum_correction",
+    "availability": "individually_entity_relation_safe_event_deletion"
+  },
+  "future_seed": 271828,
+  "future_cap": 2000,
+  "test_limit": null,
+  "selection_tolerance": 0.01,
+  "selection": "dev_seed0_gap_with_v5_absolute_test_raw_MRR_drop_guard",
+  "std_ddof": 1,
+  "sets": [
+    {
+      "name": "dev",
+      "fraction": 0.005,
+      "type": "event",
+      "policy": "equal",
+      "K": 5,
+      "train": true
+    },
+    {
+      "name": "calib_event",
+      "fraction": 0.01,
+      "type": "event",
+      "policy": "equal",
+      "K": 5,
+      "train": true
+    },
+    {
+      "name": "calib_pattern",
+      "fraction": 0.01,
+      "type": "pattern",
+      "policy": "equal_fact_budget",
+      "K": 5,
+      "train": true
+    },
+    {
+      "name": "event_0.01",
+      "fraction": 0.01,
+      "type": "event",
+      "policy": "equal",
+      "K": 5,
+      "train": true
+    },
+    {
+      "name": "pattern_0.01",
+      "align_to": "event_0.01",
+      "type": "pattern",
+      "policy": "matched_event_bins",
+      "K": 5,
+      "train": true
+    },
+    {
+      "name": "event_0.05",
+      "fraction": 0.05,
+      "type": "event",
+      "policy": "equal",
+      "K": 0,
+      "train": false
+    },
+    {
+      "name": "pattern_0.05",
+      "align_to": "event_0.05",
+      "type": "pattern",
+      "policy": "matched_event_bins",
+      "K": 0,
+      "train": false
+    }
+  ],
+  "grids": {
+    "FT": {
+      "lr": [
+        0.0001,
+        0.0003,
+        0.001
+      ],
+      "steps": [
+        20,
+        100,
+        400
+      ]
+    },
+    "GA": {
+      "lr": [
+        1e-05,
+        3e-05,
+        0.0001,
+        0.0003
+      ],
+      "steps": [
+        1,
+        5,
+        20
+      ]
+    },
+    "NegGrad+": {
+      "lr": [
+        1e-05,
+        0.0001,
+        0.001
+      ],
+      "steps": [
+        5,
+        20,
+        100
+      ],
+      "weight": [
+        0.05,
+        0.1,
+        0.3
+      ]
+    }
+  },
+  "runtime": {
+    "stage_limit_seconds": 7200,
+    "lock_hold_seconds": 45,
+    "admission_poll_seconds": 60,
+    "dependency_poll_seconds": 300,
+    "heartbeat_seconds": 600,
+    "competitive_oom_retries": 3,
+    "short_stage_seconds": 300,
+    "yield_seconds": 90,
+    "shard_target_seconds": [
+      600,
+      1800
+    ]
+  },
+  "n_layers": 1,
+  "use_static": false,
+  "time_unit": "year",
+  "paper_raw_mrr": 0.6307,
+  "quantiles": {
+    "deletion": "event_0.01",
+    "n_R": [
+      1,
+      5
+    ],
+    "finite_only": true,
+    "directions": [
+      "rhs",
+      "lhs"
+    ],
+    "q": [
+      0.25,
+      0.75
+    ],
+    "method": "linear",
+    "near": "<=q25",
+    "far": ">=q75",
+    "minimum_queries_per_group": 30,
+    "equal_cutpoints": "undetermined"
+  },
+  "raw_time_stride": 1,
+  "source_results": "../tkg_unlearning_regcn_yago_v1_job/results",
+  "ready_to_run": true,
+  "gate_version": "v2",
+  "dev_seeds": [
+    0
+  ],
+  "only_methods": [
+    "full",
+    "oracle"
+  ],
+  "gate": {
+    "lr": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "z": [
+      0.35,
+      0.5
+    ],
+    "tau": [
+      0.8
+    ],
+    "steps": 400,
+    "check_every": 25,
+    "margin": 0.1,
+    "lambda_R": 1.0,
+    "lambda_KL": 5.0,
+    "batch_size": 128,
+    "retention_snapshot_cap": 128,
+    "random_state": 0,
+    "gate_params": [
+      "dynamic_emb",
+      "emb_rel"
+    ]
+  },
+  "dev_shard_size": 2
+}

@@ -1,0 +1,73 @@
+﻿dataset,method,previous,selected,candidate,status,changed
+tnt14,RAU,"{""learning_rate"": 0.01}","{""learning_rate"": 0.01}",0.01,SELECTED,false
+tnt14,FT,"{""learning_rate"": 0.01, ""steps"": 20}","{""learning_rate"": 0.01, ""steps"": 20}",0,SELECTED,false
+tnt14,GA,"{""learning_rate"": 0.01, ""steps"": 1}","{""learning_rate"": 0.01, ""steps"": 1}",15,SELECTED,false
+tnt14,NegGrad+,"{""learning_rate"": 0.01, ""steps"": 20, ""weight"": 0.05}","{""learning_rate"": 0.01, ""steps"": 20, ""weight"": 0.05}",40,SELECTED,false
+tnt14,GradientTransformation,"{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}","{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}",13,SELECTED,false
+tnt14,GraphDPO,"{""learning_rate"": 0.001, ""steps"": 20}","{""learning_rate"": 0.001, ""steps"": 20}",10,SELECTED,false
+tnt14,ZeroFisher,"{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}","{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}",0,SELECTED,false
+tnt14,SSD,"{""alpha"": 1.0, ""lambda"": 5.0}","{""alpha"": 1.0, ""lambda"": 5.0}",2,SELECTED,false
+tnt14,RandomLabeling,"{""learning_rate"": 0.003, ""steps"": 20}","{""learning_rate"": 0.003, ""steps"": 20}",1,SELECTED,false
+tnt14,SCRUB,"{""alpha"": 1.0, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.001, ""max_epochs"": 3}","{""alpha"": 1.0, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.001, ""max_epochs"": 3}",3,SELECTED,false
+tnt14,SalUn,"{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 20}","{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 20}",1,SELECTED,false
+tnt14,IGPU,"{""epochs"": 20, ""gate_scale"": 1.0, ""lr"": 0.0001, ""repair_scale"": 1.0}","{""epochs"": 20, ""gate_scale"": 1.0, ""lr"": 0.0001, ""repair_scale"": 1.0}",7,SELECTED,false
+tcomplex,RAU,"{""learning_rate"": 0.1}","{""learning_rate"": 0.1}",0.1,SELECTED,false
+tcomplex,FT,"{""learning_rate"": 0.01, ""steps"": 400}","{""learning_rate"": 0.01, ""steps"": 400}",2,SELECTED,false
+tcomplex,GA,"{""learning_rate"": 0.01, ""steps"": 2}","{""learning_rate"": 0.01, ""steps"": 2}",9,SELECTED,false
+tcomplex,NegGrad+,"{""learning_rate"": 0.01, ""steps"": 20, ""weight"": 0.05}","{""learning_rate"": 0.01, ""steps"": 20, ""weight"": 0.05}",17,SELECTED,false
+tcomplex,GradientTransformation,"{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}","{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}",4,SELECTED,false
+tcomplex,GraphDPO,"{""learning_rate"": 0.001, ""steps"": 20}","{""learning_rate"": 0.001, ""steps"": 20}",10,SELECTED,false
+tcomplex,ZeroFisher,"{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}","{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}",0,SELECTED,false
+tcomplex,SSD,"{""alpha"": 1.0, ""lambda"": 5.0}","{""alpha"": 1.0, ""lambda"": 5.0}",2,SELECTED,false
+tcomplex,RandomLabeling,"{""learning_rate"": 0.003, ""steps"": 100}","{""learning_rate"": 0.01, ""steps"": 5}",3,SELECTED,true
+tcomplex,SCRUB,"{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}","{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}",10,SELECTED,false
+tcomplex,SalUn,"{""learning_rate"": 0.003, ""r"": 0.5, ""steps"": 100}","{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 100}",2,SELECTED,true
+tcomplex,IGPU,"{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.001, ""repair_scale"": 1.0}","{""epochs"": 5, ""gate_scale"": 0.5, ""lr"": 0.003, ""repair_scale"": 0.5}",16,SELECTED,true
+icews0515,RAU,"{""learning_rate"": 0.01}","{""learning_rate"": 0.01}",0.01,SELECTED,false
+icews0515,FT,"{""learning_rate"": 0.01, ""steps"": 400}","{""learning_rate"": 0.01, ""steps"": 400}",2,SELECTED,false
+icews0515,GA,"{""learning_rate"": 0.003, ""steps"": 5}","{""learning_rate"": 0.003, ""steps"": 5}",6,SELECTED,false
+icews0515,NegGrad+,"{""learning_rate"": 0.003, ""steps"": 20, ""weight"": 0.3}","{""learning_rate"": 0.003, ""steps"": 20, ""weight"": 0.3}",7,SELECTED,false
+icews0515,GradientTransformation,"{""epochs"": 1, ""learning_rate"": 0.001, ""output_scale"": 0.01}","{""epochs"": 1, ""learning_rate"": 0.001, ""output_scale"": 0.01}",1,SELECTED,false
+icews0515,GraphDPO,"{""learning_rate"": 0.0001, ""steps"": 100}","{""learning_rate"": 0.0001, ""steps"": 100}",8,SELECTED,false
+icews0515,ZeroFisher,"{""gamma"": 1.0, ""iteration"": 10, ""scale"": 10.0}","{""gamma"": 1.0, ""iteration"": 10, ""scale"": 10.0}",3,SELECTED,false
+icews0515,SSD,"{""alpha"": 1.0, ""lambda"": 5.0}","{""alpha"": 1.0, ""lambda"": 5.0}",2,SELECTED,false
+icews0515,RandomLabeling,"{""learning_rate"": 0.003, ""steps"": 5}","{""learning_rate"": 0.003, ""steps"": 5}",0,SELECTED,false
+icews0515,SCRUB,"{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}","{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}",10,SELECTED,false
+icews0515,SalUn,"{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 5}","{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 5}",0,SELECTED,false
+icews0515,IGPU,"{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.0001, ""repair_scale"": 0.5}","{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.0001, ""repair_scale"": 0.5}",2,SELECTED,false
+yago15k,RAU,"{""learning_rate"": 0.01}","{""learning_rate"": 0.01}",0.01,SELECTED,false
+yago15k,FT,"{""learning_rate"": 0.01, ""steps"": 400}","{""learning_rate"": 0.01, ""steps"": 400}",2,SELECTED,false
+yago15k,GA,"{""learning_rate"": 0.01, ""steps"": 2}","{""learning_rate"": 0.01, ""steps"": 2}",9,SELECTED,false
+yago15k,NegGrad+,"{""learning_rate"": 0.003, ""steps"": 50, ""weight"": 0.05}","{""learning_rate"": 0.01, ""steps"": 10, ""weight"": 0.05}",13,SELECTED,true
+yago15k,GradientTransformation,"{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}","{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}",4,SELECTED,false
+yago15k,GraphDPO,"{""learning_rate"": 0.001, ""steps"": 20}","{""learning_rate"": 0.001, ""steps"": 100}",11,SELECTED,true
+yago15k,ZeroFisher,"{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}","{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}",0,SELECTED,false
+yago15k,SSD,"{""alpha"": 50.0, ""lambda"": 5.0}","{""alpha"": 50.0, ""lambda"": 5.0}",8,SELECTED,false
+yago15k,RandomLabeling,"{""learning_rate"": 0.003, ""steps"": 5}","{""learning_rate"": 0.01, ""steps"": 5}",3,SELECTED,true
+yago15k,SCRUB,"{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}","{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}",10,SELECTED,false
+yago15k,SalUn,"{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 5}","{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 5}",0,SELECTED,false
+yago15k,IGPU,"{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.0001, ""repair_scale"": 1.0}","{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.001, ""repair_scale"": 1.0}",11,SELECTED,true
+teast,RAU,"{""learning_rate"": 0.003}","{""learning_rate"": 0.003}",0.003,SELECTED,false
+teast,FT,"{""learning_rate"": 0.01, ""steps"": 20}","{""learning_rate"": 0.01, ""steps"": 20}",0,SELECTED,false
+teast,GA,"{""learning_rate"": 0.003, ""steps"": 2}","{""learning_rate"": 0.003, ""steps"": 2}",5,SELECTED,false
+teast,NegGrad+,"{""learning_rate"": 0.003, ""steps"": 10, ""weight"": 0.1}","{""learning_rate"": 0.003, ""steps"": 10, ""weight"": 0.1}",2,SELECTED,false
+teast,GradientTransformation,"{""epochs"": 10, ""learning_rate"": 0.001, ""output_scale"": 0.0001}","{""epochs"": 10, ""learning_rate"": 0.001, ""output_scale"": 0.0001}",6,SELECTED,false
+teast,GraphDPO,"{""learning_rate"": 1e-06, ""steps"": 1}","{""learning_rate"": 1e-06, ""steps"": 1}",0,SELECTED,false
+teast,ZeroFisher,"{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}","{""gamma"": 1.0, ""iteration"": 1, ""scale"": 10.0}",0,SELECTED,false
+teast,SSD,"{""alpha"": 50.0, ""lambda"": 5.0}","{""alpha"": 50.0, ""lambda"": 5.0}",8,SELECTED,false
+teast,RandomLabeling,"{""learning_rate"": 0.003, ""steps"": 20}","{""learning_rate"": 0.003, ""steps"": 20}",1,SELECTED,false
+teast,SCRUB,"{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}","{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}",10,SELECTED,false
+teast,SalUn,"{""learning_rate"": 0.003, ""r"": 0.5, ""steps"": 20}","{""learning_rate"": 0.003, ""r"": 0.5, ""steps"": 20}",7,SELECTED,false
+teast,IGPU,"{""epochs"": 20, ""gate_scale"": 1.5, ""lr"": 0.001, ""repair_scale"": 1.0}","{""epochs"": 20, ""gate_scale"": 1.5, ""lr"": 0.001, ""repair_scale"": 1.0}",25,SELECTED,false
+tc0515,RAU,"{""learning_rate"": 0.01}","{""learning_rate"": 0.01}",0.01,SELECTED,false
+tc0515,FT,"{""learning_rate"": 0.01, ""steps"": 20}","{""learning_rate"": 0.01, ""steps"": 20}",0,SELECTED,false
+tc0515,GA,"{""learning_rate"": 0.01, ""steps"": 5}","{""learning_rate"": 0.01, ""steps"": 5}",10,SELECTED,false
+tc0515,NegGrad+,"{""learning_rate"": 0.01, ""steps"": 20, ""weight"": 0.1}","{""learning_rate"": 0.01, ""steps"": 20, ""weight"": 0.1}",18,SELECTED,false
+tc0515,GradientTransformation,"{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}","{""epochs"": 3, ""learning_rate"": 0.001, ""output_scale"": 0.01}",4,SELECTED,false
+tc0515,GraphDPO,"{""learning_rate"": 0.001, ""steps"": 100}","{""learning_rate"": 0.001, ""steps"": 100}",11,SELECTED,false
+tc0515,ZeroFisher,"{""gamma"": 1.0, ""iteration"": 100, ""scale"": 10.0}","{""gamma"": 1.0, ""iteration"": 100, ""scale"": 10.0}",6,SELECTED,false
+tc0515,SSD,"{""alpha"": 1.0, ""lambda"": 5.0}","{""alpha"": 1.0, ""lambda"": 5.0}",2,SELECTED,false
+tc0515,RandomLabeling,"{""learning_rate"": 0.01, ""steps"": 5}","{""learning_rate"": 0.01, ""steps"": 5}",3,SELECTED,false
+tc0515,SCRUB,"{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}","{""alpha"": 0.5, ""epochs"": 5, ""gamma"": 1.0, ""learning_rate"": 0.01, ""max_epochs"": 3}",10,SELECTED,false
+tc0515,SalUn,"{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 100}","{""learning_rate"": 0.003, ""r"": 0.1, ""steps"": 100}",2,SELECTED,false
+tc0515,IGPU,"{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.001, ""repair_scale"": 1.0}","{""epochs"": 5, ""gate_scale"": 1.0, ""lr"": 0.001, ""repair_scale"": 1.0}",11,SELECTED,false

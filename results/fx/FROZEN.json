@@ -1,0 +1,10 @@
+{
+  "job": "FX",
+  "approved": "2026-11-21",
+  "files": {
+    "PROTOCOL.md": "5b6b443c33d908b06270cdcb2c1fffd9412d963c037fccb0e59b5b9ff90a12e0",
+    "PREDICTIONS.txt": "772b99aa19dc1935cf7c597c6914ad345ccadd58a9764ad1daea7c0cf9c64cd1",
+    "FX0_AUDIT.md": "71ed3826c3ae9874fc0d029de80817e04e3cf197c940a53726903a0709c6c823",
+    "FX0_4090.log": "aa903a00c23d4c0d2fbe50444533357920600f9a06db607db8fca3f53eb657fd"
+  }
+}

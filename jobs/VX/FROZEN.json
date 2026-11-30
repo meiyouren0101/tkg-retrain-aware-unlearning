@@ -1,0 +1,11 @@
+{
+  "revision": "VX-20261119-1",
+  "approved": "I+II",
+  "valid_split": "full filtered valid",
+  "files": {
+    "PROTOCOL.md": "89bdb6ab98c7a7fc87025df175b53341ff0a5601931cc40d8bf3c7d014c67eda",
+    "PREDICTIONS.txt": "c71ce6cd416d250c4e29699b802bc1c39793a3a4930624cdca072e0b126725c9",
+    "screen_split.csv": "ab980ebea2b18a7de0305510ab88c97f10166dcd96861ee72247a005a5c64d68",
+    "selection_rule.py": "7c5efbce94aee305235acd213d3b1a0777987aa2817392dae2100577fae63182"
+  }
+}
